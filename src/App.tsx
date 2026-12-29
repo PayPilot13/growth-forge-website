@@ -267,10 +267,11 @@ function App() {
 
       <a
         className="floating-whatsapp"
-        onClick={() => {
+    onClick={() => {
   (window as any).gtag?.("event", "whatsapp_click", {
     event_category: "engagement",
-    event_label: "Floating WhatsApp button"
+    event_label: "Floating WhatsApp button",
+    transport_type: "beacon"
   });
 }}
         href="https://wa.me/27621295765"
